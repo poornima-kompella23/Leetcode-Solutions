@@ -43,6 +43,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3210-find-the-encrypted-string](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3210-find-the-encrypted-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3330-find-the-original-typed-string-i) |
+| [3456-find-special-substring-of-length-k](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
 ## Hash Table
 |  |
 | ------- |
