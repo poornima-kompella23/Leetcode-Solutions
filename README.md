@@ -31,6 +31,7 @@
 | [0541-reverse-string-ii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 | [3210-find-the-encrypted-string](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3210-find-the-encrypted-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3330-find-the-original-typed-string-i) |
 | [3456-find-special-substring-of-length-k](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
+| [3884-first-matching-character-from-both-ends](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
