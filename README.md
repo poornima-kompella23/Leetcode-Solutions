@@ -8,6 +8,7 @@
 | [0119-pascals-triangle-ii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0119-pascals-triangle-ii) |
 | [0229-majority-element-ii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1267-count-servers-that-communicate](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
@@ -54,6 +55,7 @@
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0229-majority-element-ii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2295-replace-elements-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
