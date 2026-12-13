@@ -42,6 +42,7 @@
 | [0541-reverse-string-ii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2315-count-asterisks](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2315-count-asterisks) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
