@@ -39,6 +39,7 @@
 |  |
 | ------- |
 | [0443-string-compression](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0443-string-compression) |
+| [0504-base-7](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0504-base-7) |
 | [0541-reverse-string-ii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -144,6 +145,7 @@
 ## Math
 |  |
 | ------- |
+| [0504-base-7](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
