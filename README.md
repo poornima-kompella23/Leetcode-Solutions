@@ -14,6 +14,7 @@
 | [1267-count-servers-that-communicate](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2295-replace-elements-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -33,6 +34,7 @@
 | [0443-string-compression](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0541-reverse-string-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -44,6 +46,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2315-count-asterisks](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2315-count-asterisks) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
