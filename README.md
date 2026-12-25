@@ -105,6 +105,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1018-binary-prefix-divisible-by-5) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -157,6 +158,7 @@
 | [0504-base-7](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
@@ -177,6 +179,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3271-hash-divided-string](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3271-hash-divided-string) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Sliding Window
 |  |
 | ------- |
@@ -189,6 +192,7 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Memoization
 |  |
 | ------- |
