@@ -162,6 +162,7 @@
 | [0509-fibonacci-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3360-stone-removal-game](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Depth-First Search
@@ -183,6 +184,7 @@
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3271-hash-divided-string](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3271-hash-divided-string) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3360-stone-removal-game](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
