@@ -58,6 +58,7 @@
 | [3456-find-special-substring-of-length-k](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3456-find-special-substring-of-length-k) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -165,6 +166,7 @@
 | [3360-stone-removal-game](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -186,6 +188,7 @@
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3360-stone-removal-game](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
