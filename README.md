@@ -167,6 +167,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3959-check-good-integer) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -189,6 +190,7 @@
 | [3360-stone-removal-game](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3959-check-good-integer) |
 ## Sliding Window
 |  |
 | ------- |
