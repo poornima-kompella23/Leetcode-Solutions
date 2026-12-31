@@ -166,6 +166,7 @@
 | [0504-base-7](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [3270-find-the-key-of-the-numbers](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3270-find-the-key-of-the-numbers) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3360-stone-removal-game](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
