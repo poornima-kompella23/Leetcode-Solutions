@@ -48,6 +48,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1078-occurrences-after-bigram](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1078-occurrences-after-bigram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -69,6 +70,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/poornima-kompella23/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
